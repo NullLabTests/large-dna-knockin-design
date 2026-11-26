@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "disclaimer": "DESIGN-STAGE CANDIDATES - NOT VALIDATED. All coordinates, guides, and sequences must be verified against GRCh38/hg38 and tested experimentally. No reagent should be ordered or administered based on this file alone.",
+  "locus": "CFTR exon 1 / intron 1 boundary (candidate landing site)",
+  "gene": "CFTR",
+  "genome_build": "GRCh38/hg38",
+  "coordinate_convention": "0-based, half-open. Cut positions are inferred from guide + PAM and should be treated as approximate (+/- a few bp).",
+  "insertion_interval": {
+    "chrom": "chr7",
+    "left_cut": 117480204,
+    "right_cut": 117480322,
+    "replaced_bp": 118,
+    "exon1_end_hg38": 117480149,
+    "intron1_offset_bp": 55,
+    "note": "Intronic landing site 55 bp downstream of the exon 1 splice donor. The cassette must preserve the exon 1 reading frame and use a splice acceptor."
+  },
+  "guides": {
+    "left": {
+      "spacer": "ACACACGCCCTCCTCTTTCG",
+      "pam": "TGG",
+      "strand": "-",
+      "cut_hg38": 117480204,
+      "note": "PAM-out left guide; PAM on the plus strand is CCA. Candidate; verify specificity."
+    },
+    "right": {
+      "spacer": "CAGAAAGCATTAAGAAGAGA",
+      "pam": "TGG",
+      "strand": "+",
+      "cut_hg38": 117480322,
+      "note": "PAM-out right guide; candidate; verify specificity and guide GC (0.35)."
+    }
+  },
+  "cargo": {
+    "name": "Splice-acceptor mini-CFTR corrective cassette (exons 2-27)",
+    "size_kb": 4.6,
+    "note": "Conceptual cassette: splice acceptor + codon-optimized CFTR cDNA from exon 2 + polyA. Preserve the exon 1 reading frame; confirm with a minigene assay."
+  },
+  "designs": [
+    {
+      "name": "CFTR_IVS1_L60_R118_circ_PAMout_v1",
+      "sequence": "TCAGGTGAGAAGGTGGCCAACCGAGCTTCGGAAAGACACGTGCCCACGAAAGAGGAGGGC",
+      "left_flap": "TCAGGTGAGAAGGTGGCCAACCGAGCTTCGGAAAGACACGTGCCCACGAAAGAGGAGGGC",
+      "right_flap": "AGATGGAAGAATGAACTGAAGCTGATTGAATAGAGAGCCACATCTACTTGCAACTGAAAA",
+      "orientation": "PAM-out",
+      "cargo_kb": 4.6,
+      "donor_type": "circular",
+      "notes": "Scored on 60-nt left flap (GC 0.6); right 60-nt flap is AT-rich (GC 0.383). PAM-out + circular."
+    },
+    {
+      "name": "CFTR_IVS1_R40_R118_circ_PAMout_v1",
+      "sequence": "AGATGGAAGAATGAACTGAAGCTGATTGAATAGAGAGCCA",
+      "left_flap": "TCAGGTGAGAAGGTGGCCAACCGAGCTTCGGAAAGACACGTGCCCACGAAAGAGGAGGGC",
+      "right_flap": "AGATGGAAGAATGAACTGAAGCTGATTGAATAGAGAGCCA",
+      "orientation": "PAM-out",
+      "cargo_kb": 4.6,
+      "donor_type": "circular",
+      "notes": "Scored on 40-nt right flap (GC 0.4); left 60-nt flap GC 0.6. The right 40-mer sits exactly at the GC 0.40 boundary."
+    },
+    {
+      "name": "CFTR_IVS1_L80_R118_circ_PAMout_v1",
+      "sequence": "CGTTGTCTCCAAACTTTTTTTCAGGTGAGAAGGTGGCCAACCGAGCTTCGGAAAGACACGTGCCCACGAAAGAGGAGGGC",
+      "left_flap": "CGTTGTCTCCAAACTTTTTTTCAGGTGAGAAGGTGGCCAACCGAGCTTCGGAAAGACACGTGCCCACGAAAGAGGAGGGC",
+      "right_flap": "AGATGGAAGAATGAACTGAAGCTGATTGAATAGAGAGCCACATCTACTTGCAACTGAAAA",
+      "orientation": "PAM-out",
+      "cargo_kb": 4.6,
+      "donor_type": "circular",
+      "notes": "Scored on 80-nt left flap (GC 0.537); contains a T6 homopolymer, so the heuristic subtracts 10. Longer arm may improve homology but needs synthesis QC."
+    },
+    {
+      "name": "CFTR_IVS1_R60_R118_circ_PAMout_v1",
+      "sequence": "AGATGGAAGAATGAACTGAAGCTGATTGAATAGAGAGCCACATCTACTTGCAACTGAAAA",
+      "left_flap": "TCAGGTGAGAAGGTGGCCAACCGAGCTTCGGAAAGACACGTGCCCACGAAAGAGGAGGGC",
+      "right_flap": "AGATGGAAGAATGAACTGAAGCTGATTGAATAGAGAGCCACATCTACTTGCAACTGAAAA",
+      "orientation": "PAM-out",
+      "cargo_kb": 4.6,
+      "donor_type": "circular",
+      "notes": "Scored on 60-nt right flap (GC 0.383); AT-rich intron 1 sequence. Consider flap re-encoding or a different landing site."
+    },
+    {
+      "name": "CFTR_IVS1_L60_R118_circ_PAMin_v1",
+      "sequence": "TCAGGTGAGAAGGTGGCCAACCGAGCTTCGGAAAGACACGTGCCCACGAAAGAGGAGGGC",
+      "left_flap": "TCAGGTGAGAAGGTGGCCAACCGAGCTTCGGAAAGACACGTGCCCACGAAAGAGGAGGGC",
+      "right_flap": "AGATGGAAGAATGAACTGAAGCTGATTGAATAGAGAGCCACATCTACTTGCAACTGAAAA",
+      "orientation": "PAM-in",
+      "cargo_kb": 4.6,
+      "donor_type": "circular",
+      "notes": "PAM-in comparator; expected lower priority for large cargo."
+    },
+    {
+      "name": "CFTR_IVS1_L60_R118_linear_PAMout_v1",
+      "sequence": "TCAGGTGAGAAGGTGGCCAACCGAGCTTCGGAAAGACACGTGCCCACGAAAGAGGAGGGC",
+      "left_flap": "TCAGGTGAGAAGGTGGCCAACCGAGCTTCGGAAAGACACGTGCCCACGAAAGAGGAGGGC",
+      "right_flap": "AGATGGAAGAATGAACTGAAGCTGATTGAATAGAGAGCCACATCTACTTGCAACTGAAAA",
+      "orientation": "PAM-out",
+      "cargo_kb": 4.6,
+      "donor_type": "linear",
+      "notes": "Linear-donor comparator; circular donors are preferred for large cargo."
+    }
+  ]
+}

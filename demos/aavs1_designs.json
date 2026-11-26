@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "disclaimer": "DESIGN-STAGE CANDIDATES - NOT VALIDATED. All coordinates, guides, and sequences must be verified against GRCh38/hg38 and tested experimentally. No reagent should be ordered or administered based on this file alone.",
+  "locus": "AAVS1 safe harbor (PPP1R12C intron 1)",
+  "gene": "PPP1R12C",
+  "genome_build": "GRCh38/hg38",
+  "coordinate_convention": "0-based, half-open. Cut positions are inferred from guide + PAM and should be treated as approximate (+/- a few bp).",
+  "insertion_interval": {
+    "chrom": "chr19",
+    "left_cut": 55115751,
+    "right_cut": 55115897,
+    "replaced_bp": 146,
+    "note": "Intronic interval replaced by the 4.2 kb cargo; verify no regulatory element is disrupted."
+  },
+  "guides": {
+    "left": {
+      "spacer": "GGGGCCACTAGGGACAGGAT",
+      "pam": "TGG",
+      "strand": "-",
+      "cut_hg38": 55115751,
+      "note": "Canonical AAVS1 T2 guide; PAM on the plus strand is CCA. Literature-derived, but still requires cell-type-specific off-target analysis."
+    },
+    "right": {
+      "spacer": "GCAAACATGCTGTCCTGAAG",
+      "pam": "TGG",
+      "strand": "+",
+      "cut_hg38": 55115897,
+      "note": "Candidate PAM-out partner selected from hg38; verify with CRISPOR/CHOPCHOP and GUIDE-seq."
+    }
+  },
+  "cargo": {
+    "name": "Promoterless reporter or ~4.2 kb mini-gene",
+    "size_kb": 4.2,
+    "note": "Placeholder cargo; the scorer only uses size_kb."
+  },
+  "designs": [
+    {
+      "name": "AAVS1_T2_L60_R146_circ_PAMout_v1",
+      "sequence": "TAGACCCAATATCAGGAGACTAGGAAGGAGGAGGCCTAAGGATGGGGCTTTTCTGTCACC",
+      "left_flap": "TAGACCCAATATCAGGAGACTAGGAAGGAGGAGGCCTAAGGATGGGGCTTTTCTGTCACC",
+      "right_flap": "AAGTGGACATAGGGGCCCGGGTTGGAGGAAGAAGACTAGCTGAGCTCTCGGACCCCTGGA",
+      "orientation": "PAM-out",
+      "cargo_kb": 4.2,
+      "donor_type": "circular",
+      "notes": "Scored on 60-nt left flap (GC 0.517); right 60-nt flap GC 0.6. Preferred architecture: PAM-out + circular."
+    },
+    {
+      "name": "AAVS1_T2_R40_R146_circ_PAMout_v1",
+      "sequence": "AAGTGGACATAGGGGCCCGGGTTGGAGGAAGAAGACTAGC",
+      "left_flap": "TAGACCCAATATCAGGAGACTAGGAAGGAGGAGGCCTAAGGATGGGGCTTTTCTGTCACC",
+      "right_flap": "AAGTGGACATAGGGGCCCGGGTTGGAGGAAGAAGACTAGC",
+      "orientation": "PAM-out",
+      "cargo_kb": 4.2,
+      "donor_type": "circular",
+      "notes": "Scored on 40-nt right flap (GC 0.575); left 60-nt flap GC 0.517. Shorter right arm; check junction efficiency."
+    },
+    {
+      "name": "AAVS1_T2_R60_R146_circ_PAMout_v1",
+      "sequence": "AAGTGGACATAGGGGCCCGGGTTGGAGGAAGAAGACTAGCTGAGCTCTCGGACCCCTGGA",
+      "left_flap": "TAGACCCAATATCAGGAGACTAGGAAGGAGGAGGCCTAAGGATGGGGCTTTTCTGTCACC",
+      "right_flap": "AAGTGGACATAGGGGCCCGGGTTGGAGGAAGAAGACTAGCTGAGCTCTCGGACCCCTGGA",
+      "orientation": "PAM-out",
+      "cargo_kb": 4.2,
+      "donor_type": "circular",
+      "notes": "Scored on 60-nt right flap (GC 0.6); left 60-nt flap GC 0.517. Preferred architecture: PAM-out + circular."
+    },
+    {
+      "name": "AAVS1_T2_R80_R146_circ_PAMout_v1",
+      "sequence": "AAGTGGACATAGGGGCCCGGGTTGGAGGAAGAAGACTAGCTGAGCTCTCGGACCCCTGGAAGATGCCATGACAGGGGGCT",
+      "left_flap": "TAGACCCAATATCAGGAGACTAGGAAGGAGGAGGCCTAAGGATGGGGCTTTTCTGTCACC",
+      "right_flap": "AAGTGGACATAGGGGCCCGGGTTGGAGGAAGAAGACTAGCTGAGCTCTCGGACCCCTGGAAGATGCCATGACAGGGGGCT",
+      "orientation": "PAM-out",
+      "cargo_kb": 4.2,
+      "donor_type": "circular",
+      "notes": "Scored on 80-nt right flap (GC 0.6); left 60-nt flap GC 0.517. Longer arm; check synthesis and secondary structure."
+    },
+    {
+      "name": "AAVS1_T2_L60_R146_circ_PAMin_v1",
+      "sequence": "TAGACCCAATATCAGGAGACTAGGAAGGAGGAGGCCTAAGGATGGGGCTTTTCTGTCACC",
+      "left_flap": "TAGACCCAATATCAGGAGACTAGGAAGGAGGAGGCCTAAGGATGGGGCTTTTCTGTCACC",
+      "right_flap": "AAGTGGACATAGGGGCCCGGGTTGGAGGAAGAAGACTAGCTGAGCTCTCGGACCCCTGGA",
+      "orientation": "PAM-in",
+      "cargo_kb": 4.2,
+      "donor_type": "circular",
+      "notes": "PAM-in comparator; expected lower priority for large cargo under the published QuadPE heuristics."
+    },
+    {
+      "name": "AAVS1_T2_L60_R146_linear_PAMout_v1",
+      "sequence": "TAGACCCAATATCAGGAGACTAGGAAGGAGGAGGCCTAAGGATGGGGCTTTTCTGTCACC",
+      "left_flap": "TAGACCCAATATCAGGAGACTAGGAAGGAGGAGGCCTAAGGATGGGGCTTTTCTGTCACC",
+      "right_flap": "AAGTGGACATAGGGGCCCGGGTTGGAGGAAGAAGACTAGCTGAGCTCTCGGACCCCTGGA",
+      "orientation": "PAM-out",
+      "cargo_kb": 4.2,
+      "donor_type": "linear",
+      "notes": "Linear-donor comparator; circular donors retain large-cargo efficiency better in the published QuadPE data."
+    }
+  ]
+}

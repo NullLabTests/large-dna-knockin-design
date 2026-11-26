@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this design toolkit, please cite the repository and the underlying 2025-2026 literature. This is design-stage computational work requiring wet-lab validation."
+title: "Large DNA Knock-in Design Toolkit"
+abstract: "Computational design tools, ranked experimental matrix, and locus-specific demos for high-efficiency multi-kb DNA knock-ins with QuadPE and circular donors."
+authors:
+  - name: "NullLabTests and contributors"
+year: 2026
+license: MIT
+repository-code: "https://github.com/NullLabTests/large-dna-knockin-design"
+keywords:
+  - CRISPR
+  - prime editing
+  - QuadPE
+  - gene editing
+  - large knock-in
+  - synthetic biology
+  - computational biology
+  - open source

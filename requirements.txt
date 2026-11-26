@@ -1,0 +1,5 @@
+# Design-stage toolkit: no third-party runtime dependencies.
+# The scorer uses only the Python standard library (Python 3.9+).
+#
+# Optional development tools:
+# pytest>=8
