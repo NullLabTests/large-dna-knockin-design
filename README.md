@@ -3,7 +3,7 @@
 **QuadPE · circular donors · locus-specific design scoring · in vivo protocol planning**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![GitHub stars](https://img.shields.io/github/stars/NullLabTests/large-dna-knockin-design?style=social)](https://github.com/NullLabTests/large-dna-knockin-design/stargazers)
 [![Status: design-stage](https://img.shields.io/badge/status-design--stage%20%2F%20computational-orange.svg)](#status-and-limitations)
 [![Topic: large knock-in](https://img.shields.io/badge/topic-large%20knock--in-purple.svg)](#)
@@ -110,7 +110,7 @@ python3 -m pip install -r requirements.txt
 ```
 
 The scorer uses only the Python standard library. `requirements.txt` is
-intentionally dependency-free; Python 3.9+ is recommended.
+intentionally dependency-free; Python 3.11+ is recommended and exercised in CI.
 
 ## Usage
 

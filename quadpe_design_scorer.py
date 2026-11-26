@@ -40,7 +40,7 @@ JSON input may be either a top-level list of design objects or an object with a
 metadata (locus, guides, coordinates) is ignored by the scorer but preserved in
 the source JSON for human review.
 
-No third-party dependencies. Python 3.9+.
+No third-party dependencies. Python 3.11+.
 """
 
 from __future__ import annotations

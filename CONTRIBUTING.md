@@ -54,7 +54,7 @@ repository; the bar is **transparency and verifiability**, not headline numbers.
 
 ## Code style
 
-- Python 3.9+, standard library only for runtime code.
+- Python 3.11+, standard library only for runtime code.
 - Keep the scorer deterministic and dependency-free.
 - Add a docstring to new public functions.
 - Prefer explicit, readable code over clever one-liners.
